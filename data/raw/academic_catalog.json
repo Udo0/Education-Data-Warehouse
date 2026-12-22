@@ -1,0 +1,1058 @@
+{
+  "students": [
+    {
+      "student_id": 1,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 2,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 3,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 4,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 5,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 6,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 7,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 8,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 9,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 10,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 11,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 12,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 13,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 14,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 15,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 16,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 17,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 18,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 19,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 20,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 21,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 22,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 23,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 24,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 25,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 26,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 27,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 28,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 29,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 30,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 31,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 32,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 33,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 34,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 35,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 36,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 37,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 38,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 39,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 40,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 41,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 42,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 43,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 44,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 45,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 46,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 47,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 48,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 49,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 50,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 51,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 52,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 53,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 54,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 55,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 56,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 57,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 58,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 59,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 60,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 61,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 62,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 63,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 64,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 65,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 66,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 67,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 68,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 69,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 70,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 71,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 72,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 73,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 74,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 75,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 76,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 77,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 78,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 79,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 80,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 81,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 82,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 83,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 84,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 85,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 86,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 87,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 88,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 89,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 90,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 91,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 92,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 93,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 94,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 95,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 96,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 97,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 98,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 99,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 100,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 101,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 102,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 103,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 104,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 105,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 106,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 107,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 108,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 109,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 110,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 111,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 112,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 113,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 114,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 115,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 116,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 117,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 118,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 119,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 120,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 121,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 122,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 123,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 124,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 125,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 126,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 127,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 128,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 129,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 130,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 131,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 132,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 133,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 134,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 135,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 136,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 137,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 138,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 139,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 140,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 141,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 142,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 143,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 144,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 145,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 146,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 147,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 148,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 149,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 150,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 151,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 152,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 153,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 154,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 155,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 156,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 157,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 158,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 159,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 160,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 161,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 162,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 163,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 164,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 165,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 166,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 167,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 168,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 169,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 170,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 171,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 172,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 173,
+      "department": "Computer Science",
+      "level": 3
+    },
+    {
+      "student_id": 174,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 175,
+      "department": "Business Administration",
+      "level": 3
+    },
+    {
+      "student_id": 176,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 177,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 178,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 179,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 180,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 181,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 182,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 183,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 184,
+      "department": "Business Administration",
+      "level": 4
+    },
+    {
+      "student_id": 185,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 186,
+      "department": "BIS",
+      "level": 1
+    },
+    {
+      "student_id": 187,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 188,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 189,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 190,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 191,
+      "department": "BIS",
+      "level": 3
+    },
+    {
+      "student_id": 192,
+      "department": "Computer Science",
+      "level": 1
+    },
+    {
+      "student_id": 193,
+      "department": "Computer Science",
+      "level": 2
+    },
+    {
+      "student_id": 194,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 195,
+      "department": "Business Administration",
+      "level": 1
+    },
+    {
+      "student_id": 196,
+      "department": "Computer Science",
+      "level": 4
+    },
+    {
+      "student_id": 197,
+      "department": "Business Administration",
+      "level": 2
+    },
+    {
+      "student_id": 198,
+      "department": "BIS",
+      "level": 2
+    },
+    {
+      "student_id": 199,
+      "department": "BIS",
+      "level": 4
+    },
+    {
+      "student_id": 200,
+      "department": "BIS",
+      "level": 2
+    }
+  ],
+  "courses": [
+    {
+      "course_id": 1,
+      "course_name": "Database Systems",
+      "category": "Technology"
+    },
+    {
+      "course_id": 2,
+      "course_name": "Programming",
+      "category": "Technology"
+    },
+    {
+      "course_id": 3,
+      "course_name": "Networking",
+      "category": "Technology"
+    },
+    {
+      "course_id": 4,
+      "course_name": "Accounting",
+      "category": "Business"
+    },
+    {
+      "course_id": 5,
+      "course_name": "Marketing",
+      "category": "Business"
+    },
+    {
+      "course_id": 6,
+      "course_name": "Management",
+      "category": "Business"
+    }
+  ],
+  "terms": [
+    {
+      "term_id": 1,
+      "academic_year": "2024/2025",
+      "semester": "Fall"
+    },
+    {
+      "term_id": 2,
+      "academic_year": "2024/2025",
+      "semester": "Spring"
+    },
+    {
+      "term_id": 3,
+      "academic_year": "2025/2026",
+      "semester": "Fall"
+    },
+    {
+      "term_id": 4,
+      "academic_year": "2025/2026",
+      "semester": "Spring"
+    }
+  ]
+}
