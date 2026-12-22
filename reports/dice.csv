@@ -1,0 +1,5 @@
+department,category,assessments,avg_score,pass_rate
+BIS,Business,234,71.52,78.63
+BIS,Technology,228,70.11,72.37
+Computer Science,Business,143,74.74,81.12
+Computer Science,Technology,139,70.25,70.5
